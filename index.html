@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAVE Massage Studio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <input class="nav-toggle" type="checkbox" id="nav-toggle">
+
+
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo">
+                    <img src="images/logo1.jpg" alt="WAVE Massage Studio" width="180" height="76">
+                </a>
+
+                <ul class="menu">
+                    <li><a href="#services">Послуги</a></li>
+                    <li><a href="#about">Про нас</a></li>
+                    <li><a href="#prices">Ціни</a></li>
+                    <li><a href="#reviews">Відгуки</a></li>
+                    <li><a href="#contacts">Контакти</a></li>
+                </ul>
+
+                <a href="#contacts" class="btn btn--header">Записатись →</a>
+
+                <label class="burger" for="nav-toggle" aria-label="Відкрити меню">
+                    <img src="images/iconifymenu.svg" alt="" width="28" height="28">
+                </label>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+
+        <section class="hero">
+            <picture>
+                <source media="(max-width: 480px)" srcset="images/hero2.jpg" width="853" height="1280">
+                <img class="hero__img" src="images/hero1.jpg" alt="Масажистка виконує масаж спини" width="1280" height="640" fetchpriority="high">
+            </picture>
+
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <p class="hero__subtitle">Масажний салон</p>
+                    <h1>Турбота про ваше тіло та спокій</h1>
+                    <p class="hero__text">Професійний масаж для відновлення енергії, зняття напруги та покращення самопочуття.</p>
+                    <a href="#services" class="btn">Обрати масаж →</a>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="services" class="services">
+            <div class="container services__inner">
+                <div class="services__head">
+                    <h2>Наші послуги</h2>
+                    <p class="section-desc">Оберіть той вид масажу, який підходить саме вам!</p>
+                </div>
+
+                <a href="#prices" class="btn services__btn">Детальніше →</a>
+
+                <div class="cards-grid">
+                    <article class="card">
+                        <span class="badge">Популярне</span>
+                        <img class="card__icon" src="images/iconifylotus.svg" alt="" width="64" height="64" loading="lazy">
+                        <h3>Класичний масаж</h3>
+                        <p>Знімає втому, покращує кровообіг і розслаблює м’язи.</p>
+                    </article>
+                    <article class="card">
+                        <img class="card__icon" src="images/iconifybody.svg" alt="" width="64" height="64" loading="lazy">
+                        <h3>Спортивний масаж</h3>
+                        <p>Прискорює відновлення м’язів і готує до навантажень.</p>
+                    </article>
+                    <article class="card">
+                        <img class="card__icon" src="images/iconifyhand.svg" alt="" width="64" height="64" loading="lazy">
+                        <h3>Лікувальний масаж</h3>
+                        <p>Усуває біль, затиски та відновлює після травм.</p>
+                    </article>
+                    <article class="card">
+                        <img class="card__icon" src="images/iconifybodyweight.svg" alt="" width="64" height="64" loading="lazy">
+                        <h3>Лімфодренажний масаж</h3>
+                        <p>Виводить зайву рідину та усуває набряки.</p>
+                    </article>
+                    <article class="card">
+                        <img class="card__icon" src="images/iconifymassage.svg" alt="" width="64" height="64" loading="lazy">
+                        <h3>Антицелюлітний масаж</h3>
+                        <p>Покращує пружність шкіри.</p>
+                    </article>
+                    <article class="card">
+                        <img class="card__icon" src="images/iconifystone.svg" alt="" width="64" height="64" loading="lazy">
+                        <h3>Масаж гарячими каменями</h3>
+                        <p>Глибоко прогріває м’язи та знімає стрес.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="about" class="about">
+            <div class="container about__inner">
+                <div class="about__head">
+                    <h2>Про нас</h2>
+                    <p class="about__subtitle">Простір, де ви відчуваєте себе краще!</p>
+                </div>
+
+                <img class="about__img" src="images/message1.jpg" alt="Кабінет масажу зі свічками та рушниками" width="576" height="813" loading="lazy">
+
+                <div class="about__text">
+                    <p>Ми створили простір, де кожен може відпочити, відновити сили та подбати про себе та своє тіло.</p>
+                    <p>Наші масажисти — це професіонали з досвідом, які уважно ставляться до вас, ваших потреб і вподобань.</p>
+                </div>
+
+                <ul class="about__features">
+                    <li>
+                        <img src="images/iconifyleaf.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>Досвідчені майстри</span>
+                    </li>
+                    <li>
+                        <img src="images/iconifyheart.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>Індивідуальний підхід</span>
+                    </li>
+                    <li>
+                        <img src="images/iconifyprotect.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>Високі стандарти гігієни</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+
+        <section class="banner">
+            <h2>Відчуйте різницю вже сьогодні!</h2>
+            <a href="#contacts" class="btn btn--outline">Записатись →</a>
+        </section>
+
+
+        <section id="prices" class="prices">
+            <div class="container">
+                <h2>Ціни</h2>
+                <p class="prices__hint">Гортайте вправо, щоб побачити всі види масажу →</p>
+
+                <div class="prices__track" tabindex="0" role="region" aria-label="Ціни на види масажу">
+
+                    <article class="plan plan--featured">
+                        <span class="plan__badge">Популярне</span>
+                        <h3 class="plan__name">Класичний масаж</h3>
+                        <p class="plan__price">800 <span>грн</span></p>
+                        <ul class="plan__list">
+                            <li>Тривалість 60 хв</li>
+                            <li>Знімає втому</li>
+                            <li>Покращує кровообіг</li>
+                            <li>Розслаблює м’язи</li>
+                        </ul>
+                        <a class="btn plan__btn" href="#contacts">Записатись</a>
+                    </article>
+
+                    <article class="plan">
+                        <h3 class="plan__name">Спортивний масаж</h3>
+                        <p class="plan__price">900 <span>грн</span></p>
+                        <ul class="plan__list">
+                            <li>Тривалість 60 хв</li>
+                            <li>Прискорює відновлення м’язів</li>
+                            <li>Готує до навантажень</li>
+                        </ul>
+                        <a class="btn btn--ghost plan__btn" href="#contacts">Записатись</a>
+                    </article>
+
+                    <article class="plan">
+                        <h3 class="plan__name">Лікувальний масаж</h3>
+                        <p class="plan__price">800 <span>грн</span></p>
+                        <ul class="plan__list">
+                            <li>Тривалість 60 хв</li>
+                            <li>Усуває біль і затиски</li>
+                            <li>Відновлює після травм</li>
+                        </ul>
+                        <a class="btn btn--ghost plan__btn" href="#contacts">Записатись</a>
+                    </article>
+
+                    <article class="plan">
+                        <h3 class="plan__name">Лімфодренажний масаж</h3>
+                        <p class="plan__price">900 <span>грн</span></p>
+                        <ul class="plan__list">
+                            <li>Тривалість 60 хв</li>
+                            <li>Виводить зайву рідину</li>
+                            <li>Усуває набряки</li>
+                        </ul>
+                        <a class="btn btn--ghost plan__btn" href="#contacts">Записатись</a>
+                    </article>
+
+                    <article class="plan">
+                        <h3 class="plan__name">Антицелюлітний масаж</h3>
+                        <p class="plan__price">600 <span>грн</span></p>
+                        <ul class="plan__list">
+                            <li>Тривалість 30 хв</li>
+                            <li>Покращує пружність шкіри</li>
+                            <li>Підходить як експрес-процедура</li>
+                        </ul>
+                        <a class="btn btn--ghost plan__btn" href="#contacts">Записатись</a>
+                    </article>
+
+                    <article class="plan">
+                        <h3 class="plan__name">Масаж гарячими каменями</h3>
+                        <p class="plan__price">1300 <span>грн</span></p>
+                        <ul class="plan__list">
+                            <li>Тривалість 90 хв</li>
+                            <li>Глибоко прогріває м’язи</li>
+                            <li>Знімає стрес</li>
+                        </ul>
+                        <a class="btn btn--ghost plan__btn" href="#contacts">Записатись</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <h2>Відгуки</h2>
+                <p class="section-desc">Ваша думка важлива для нас!</p>
+
+                <div class="reviews__grid">
+                    <article class="review-card">
+                        <h3>Анастасія</h3>
+                        <time datetime="2025-09-02">02.09.2025</time>
+                        <p>Неймовірне місце! Майстри, атмосфера, сервіс - все на найвищому рівні</p>
+                    </article>
+                    <article class="review-card">
+                        <h3>Олена</h3>
+                        <time datetime="2024-02-15">15.02.2024</time>
+                        <p>Прекрасний салон з дуже приємною атмосферою. Чисто та затишно.</p>
+                    </article>
+                </div>
+
+                <img class="reviews__dots" src="images/iconifymore4dots.svg" alt="" width="48" height="48" loading="lazy">
+
+                <div class="reviews__action">
+                    <a href="#contacts" class="btn">Залишити відгук →</a>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contacts" class="contacts">
+            <div class="container contacts__inner">
+                <div class="contacts__info">
+                    <h2>Наші контакти</h2>
+                    <div class="contacts__item">
+                        <img src="images/iconifylocation.svg" alt="Адреса" width="36" height="36" loading="lazy">
+                        <span>м. Львів, вул. Прикладна, 12</span>
+                    </div>
+                    <div class="contacts__item">
+                        <img src="images/iconifyphone.svg" alt="Телефон" width="36" height="36" loading="lazy">
+                        <a href="tel:+380971234567">+380 97 123 45 67</a>
+                    </div>
+                    <div class="contacts__item">
+                        <img src="images/iconifytime.svg" alt="Графік роботи" width="36" height="36" loading="lazy">
+                        <span>Пн-Нд: 9:00-20:00</span>
+                    </div>
+                </div>
+
+                <form class="contacts__form" action="https://formspree.io/f/mdegogzj" method="post">
+                    <div class="form__head">
+                        <h3>Запис на візит</h3>
+                        <p>Передзвонимо протягом 15 хвилин у робочий час.</p>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="name">Ім’я</label>
+                        <input type="text" id="name" name="name" placeholder="Анастасія" required>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="phone">Телефон</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+380 __ ___ __ __" required>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="service">Послуга</label>
+                        <select id="service" name="service" required>
+                            <option value="" selected disabled>Обрати послугу</option>
+                            <option>Класичний масаж</option>
+                            <option>Спортивний масаж</option>
+                            <option>Лікувальний масаж</option>
+                            <option>Лімфодренажний масаж</option>
+                            <option>Антицелюлітний масаж</option>
+                            <option>Масаж гарячими каменями</option>
+                        </select>
+                    </div>
+
+                    <div class="form__group">
+                        <label for="master">Майстер</label>
+                        <select id="master" name="master">
+                            <option value="any" selected>Не має значення</option>
+                            <option value="igor">Ігор</option>
+                            <option value="olena">Олена</option>
+                            <option value="maksym">Віра</option>
+                        </select>
+                    </div>
+
+                    <fieldset class="form__group form__radios">
+                        <legend>Як з вами зв’язатися</legend>
+                        <label><input type="radio" name="contact" value="call" checked> Подзвонити</label>
+                        <label><input type="radio" name="contact" value="message"> Написати</label>
+                    </fieldset>
+
+                    <div class="form__group">
+                        <label for="comment">Коментар</label>
+                        <textarea id="comment" name="comment" placeholder="Наприклад: хочу до Ігоря після 18:00" rows="3"></textarea>
+                    </div>
+
+                    <label class="form__consent">
+                        <input type="checkbox" name="consent" required>
+                        Погоджуюсь на обробку персональних даних
+                    </label>
+
+                    <button type="submit" class="btn btn--full">Записатися</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <a href="#" class="footer__logo">
+                <img src="images/logo2.jpg" alt="WAVE Massage Studio" width="180" height="76" loading="lazy">
+            </a>
+
+            <ul class="footer__menu">
+                <li><a href="#services">Послуги</a></li>
+                <li><a href="#about">Про нас</a></li>
+                <li><a href="#prices">Ціни</a></li>
+                <li><a href="#reviews">Відгуки</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
+
+            <div class="footer__socials">
+                <a href="#" target="_blank" rel="noopener"><img src="images/iconifyinstalogo.svg" alt="Instagram" width="36" height="36" loading="lazy"></a>
+                <a href="#" target="_blank" rel="noopener"><img src="images/iconifyfacebooklogo.svg" alt="Facebook" width="36" height="36" loading="lazy"></a>
+            </div>
+
+            <p class="footer__copyright">2026 Wave. Всі права захищені</p>
+        </div>
+    </footer>
+
+</body>
+</html>
